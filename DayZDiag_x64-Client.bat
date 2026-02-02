@@ -15,7 +15,7 @@ set serverProfile=profiles
 : :Logical CPU cores to use (Equal or less than available)
 set serverCPU=16
 : :mods (@modName;@anotherModname)
-set "mods=!Workshop/@CF;!Workshop/@VPPAdminTools;@GAREA_Leaderboard;"
+set "mods=!Workshop/@CF;!Workshop/@VPPAdminTools;GAREA_Leaderboard;"
 : :playerName
 set playerName=Maxallica
 

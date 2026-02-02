@@ -14,7 +14,7 @@ set serverProfile=profiles
 : :Logical CPU cores to use (Equal or less than available)
 set serverCPU=16
 : :mods (@modName;@anotherModname)
-set mods=@CF;@VPPAdminTools;@GAREA_Leaderboard;
+set mods=!Workshop/@CF;!Workshop/@VPPAdminTools;GAREA_Leaderboard;
 : :serverMods (@modName;@anotherModname)
 set serverMods=@CrimsonZamboniDeathmatch;
 
